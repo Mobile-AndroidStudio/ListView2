@@ -21,7 +21,6 @@ public class AffichageQuestionActivity extends AppCompatActivity {
         String description = getIntent().getStringExtra("description");
 
         question.setText("Voulez-vous travailler avec " + appName + " qui est "  + description + " ?");
-55
         btnOui.setOnClickListener(v -> {
             AlertDialog.Builder adb = new AlertDialog.Builder(AffichageQuestionActivity.this);
             adb.setTitle("Ton choix");
